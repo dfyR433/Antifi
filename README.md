@@ -43,11 +43,3 @@ The project focuses on transparency, modularity, and hands-on learning, making i
 * **Bug Reports & Feature Requests**: GitHub Issues
 * **Documentation & Guides**: GitHub Wiki
 * **Prebuilt Binaries**: GitHub Releases
-
----
-
-## License
-
-**MIT License**
-
-This project is intended **strictly for educational purposes and authorized security testing**.
