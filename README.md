@@ -4,9 +4,9 @@
 
 ## Overview
 
-**AntiFi** is an **ESP32-based Wi-Fi security research and penetration testing platform** designed to provide **low-level control of IEEE 802.11 behavior**
+**AntiFi** is an **ESP32-based Wi-Fi security research and penetration testing tool** designed to provide **low-level control of IEEE 802.11 behavior**
 
-The project focuses on transparency, modularity, and hands-on learning, making it suitable for **students, researchers, and security professionals** who want to study Wi-Fi protocols beyond high-level abstractions.
+The project focuses on transparency, modularity, and hands-on learning, making it suitable for students who want to study Wi-Fi protocols beyond high-level abstractions.
 
 ---
 
